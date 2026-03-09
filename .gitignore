@@ -1,0 +1,22 @@
+# Environment and secrets
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Local tooling/cache
+.tmp_test_deps/
+ngrok.exe
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
